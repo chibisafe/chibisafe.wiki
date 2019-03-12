@@ -14,4 +14,3 @@ Below there's a list of sites using lolisafe in production, so if you are lookin
 - [u.kawaaii.moe](https://u.kawaaii.moe/): Yet another clone with different & kawaii looks (10mb limit)
 - [upld.pro](https://upld.pro/): Powerful and secure image host, with custom CSS
 - Feel free to make a PR to add your site here.
-- OwO
