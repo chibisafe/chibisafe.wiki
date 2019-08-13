@@ -4,7 +4,6 @@ Below there's a list of sites using lolisafe in production, so if you are lookin
 
 - [lolisafe.moe](https://lolisafe.moe): A small safe worth protecting.
 - [safe.fiery.me](https://safe.fiery.me): Just another clone.
-- [kayo.moe](https://kayo.moe): File hosting for all~
 - [dmca.gripe](https://dmca.gripe): a dmca-resistant, permanent file hosting service.
 - [safe.succmy.wang](https://safe.succmy.wang): A private clone with a ~~funny~~ bad name
 - [discordjs.moe](https://discordjs.moe): A まじ卍 as fuck copy of lolisafe.moe
