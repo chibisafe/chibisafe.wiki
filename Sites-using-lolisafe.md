@@ -9,4 +9,5 @@ Below there's a list of sites using lolisafe in production, so if you are lookin
 - [discordjs.moe](https://discordjs.moe): A まじ卍 as fuck copy of lolisafe.moe
 - [upld.pro](https://upld.pro/): Powerful and secure image host, with custom CSS
 - [not-a.live](https://not-a.live/): Fork based on a cult
+- [cutie.wtf](https://cutie.wtf/): Fork based on safe.fiery.me - *nsfw*
 - Feel free to make a PR to add your site here.
